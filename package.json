@@ -1,0 +1,52 @@
+{
+  "name": "onyxcine-pdf",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/JS SDK for Onyxcine PDF API (invoices, receipts, AI markdown reports, HTML/URL to PDF, and 1200x630 OG cards) for Cloudflare Workers, Next.js, and Node.js.",
+  "keywords": [
+    "pdf",
+    "html-to-pdf",
+    "markdown-to-pdf",
+    "invoice-pdf",
+    "og-image",
+    "cloudflare-workers",
+    "nextjs",
+    "serverless",
+    "puppeteer-alternative",
+    "gotenberg-alternative",
+    "onyxcine"
+  ],
+  "license": "MIT",
+  "homepage": "https://onyxcine.com/pdf",
+  "author": "Onyxcine Studio <support@onyxcine.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANGHYPER/onyxcine-pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANGHYPER/onyxcine-pdf/issues"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/sdk.test.mjs"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,4 @@
+node_modules/
+dist/.cjs-tmp/
+*.log
+.DS_Store
