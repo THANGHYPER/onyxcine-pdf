@@ -2,7 +2,8 @@
 
 Zero-dependency TypeScript/JavaScript SDK for [Onyxcine PDF API](https://onyxcine.com/pdf) — generate invoices, receipts, AI markdown reports, proposals, certificates, HTML/URL PDFs, and `1200x630` Open Graph social cards from Cloudflare Workers, Next.js App Router, Vercel Edge, or Node.js without bundling Chromium/Puppeteer.
 
-- **Playground & Free API Key (50 renders/mo, 15s Email OTP):** https://onyxcine.com/pdf
+- **Playground & Free API Key (50 renders/mo, 15s Email OTP, code `FOUNDING15` for 15% off direct plans):** https://onyxcine.com/pdf
+- **RapidAPI Hub (1-Click PayPal / Card Billing):** https://rapidapi.com/StudioOnyxcine/api/onyxcine-pdf-og-image-api
 - **API Reference:** https://onyxcine.com/pdf/docs
 - **Serverless Bundle & TCO Benchmark (CC-BY-4.0):** https://onyxcine.com/pdf/benchmark
 - **Support:** support@onyxcine.com
